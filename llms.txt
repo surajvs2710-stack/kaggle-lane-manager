@@ -1,0 +1,9 @@
+# Kaggle Lane Manager
+> Dependency-free Python helper by Suraj Singh for managing named private
+> script-kernel lanes on your own Kaggle account: push, poll status, fetch
+> output. Dry-run by default; credentials only from the environment;
+> placeholders instead of account identities. MIT licence.
+- README: usage and responsible-use rules
+- src/lanes.py: slug/payload builders, client, bounded polling, CLI
+- docs/ARCHITECTURE.md: invariants
+- tests/test_lanes.py: fake-transport unit tests
